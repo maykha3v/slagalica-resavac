@@ -1,0 +1,231 @@
+# Independent exam: written by another model, never used for tuning or for the knowledge base.
+A Ahilova, Peta kolona, Damoklov, Pirova > antika
+A Ajfelova kula, Sena, Luvr, moda > Pariz
+A Arijadnina, Crvena, Vodilja, Konac > nit
+A Babino, Indijansko, Miholjsko, Bablje > leto
+A Bela, Crna, Siva, Moždana > masa
+A Beli, Crni, Žuti, Tihi > okean
+A Crna, Bela, Izgubljena, Zlatno grlo > ovca
+A Crveni, Žuti, Vizit, Kreditna > karton
+A Derviš, Tvrđava, Ahmed Nurudin, Meša > Selimović
+A Dom za vešanje, Andergraund, Drvengrad, Mokra Gora > Kusturica
+A Eskim, sneg, kupola, led > iglu
+A Fjordovi, Vikinzi, Oslo, Munk > Norveška
+A Gordijev, Mrtvi, Morski, Pertle > čvor
+A Gorski, Car, Lovćen, Luča > Njegoš
+A Gvozdena, Berlinski, Kineski, Plač > zid
+A Jabuka, Prizma, Sila, Principi > Njutn
+A Kengur, Koala, Kanbera, Bumerang > Australija
+A Ko to tamo peva, Maratonci, Balkanski špijun, Dušan > Kovačević
+A Labudova, Sirenin, Narodna, Bojni > pesma
+A Lavlji, Kraljevski, Poreski, Senka > deo
+A Mona Liza, Vitruvijev čovek, Tajna večera, Vinči > Leonardo
+A Morski, Dnevni, Trojanski, Seoski > pas
+A Munja, Smiljan, Golub, Naizmenična > Tesla
+A Na Drini, Pont Neuf, Uzdisaja, Vazdušni > most
+A Nečista, Hladnokrvna, Plava, Loza > krv
+A Nil, Piramide, Sfinga, Faraon > Egipat
+A Nil, piramide, faraon, Kairo > Egipat
+A Orlovi, Rano, Doživljaji, Branko > Ćopić
+A Pandorina, Crna, Muzička, Poštanska > kutija
+A Pančićeva omorika, Drina, Perućac, Mitrovac > Tara
+A Prokleta avlija, Nobel, Travnik, Ćuprija > Andrić
+A Ptice, Psiho, Vrtoglavica, Saspens > Hičkok
+A Relativnost, Isplažen jezik, Violina, Princeton > Ajnštajn
+A Rim, Koloseum, Forum, Papa > Vatikan
+A Rubikon, Brut, Ide martovske, Veni vidi vici > Cezar
+A Seobe, Dnevnik o Čarnojeviću, Sumatra, Lament nad Beogradom > Crnjanski
+A Skitnica, Štap, Polucilindar, Nemi film > Čaplin
+A Slepo, Crevo, Kurje, Sokolovo > oko
+A Suvi, Trostruki, Skakač, Koš > šut
+A Trojanski, Na poklon, Šahovski, Dorat > konj
+A Uvo, Suncokreti, Arl, Zvezdana noć > Gog
+A Vaga, Eureka, Poluga, Kada > Arhimed
+A Vaterlo, Elba, Korzika, Austerlic > Napoleon
+A Vimbldon, Rolan Garos, Melburn, Novak > tenis
+A Vučji, Mlečni, Zubar, Kutnjak > zub
+A Zlatna, Gvozdena, Kamena, Srednji vek > doba
+A Zlatni, Medveđa, Gorki, Olimpijska > medalja
+A Zlatno, Argonauti, Jason, Crna ovca > runo
+A blende, objektiv, blic, album > fotografija
+A brašno, mlin, klas, žetva > pšenica
+A dine, oaza, kamila, Sahara > pustinja
+A dleto, mermer, statua, Meštrović > vajar
+A drška, žbice, kiša, sklapanje > kišobran
+A igla, konac, makaze, metar > krojač
+A igrači, mat, rokada, top > šah
+A kalup, glina, grnčar, peć > keramika
+A kazaljke, brojčanik, navijanje, alarm > sat
+A kompas, sidro, kormilo, paluba > brod
+A kora, sredina, kvasac, peć > hleb
+A korice, poglavlje, stranica, autor > knjiga
+A košnica, med, vosak, roj > pčela
+A krater, lava, pepeo, erupcija > vulkan
+A krošnja, godovi, koren, stablo > drvo
+A kulise, režiser, kadar, klapa > film
+A kvasac, hmelj, ječam, pena > pivo
+A ljuska, žumance, belance, omlet > jaje
+A mozaik, freska, ikona, ikonostas > crkva
+A mreža, udica, mamac, čamac > ribar
+A nakovanj, čekić, mehovi, potkovica > kovač
+A note, dirigent, uvertira, arija > opera
+A peron, šine, vozni red, lokomotiva > stanica
+A platno, štafelaj, četkica, paleta > slikar
+A police, katalog, članarina, tišina > biblioteka
+A pčelinjak, latica, miris, buket > cvet
+A ram, odraz, staklo, sujeta > ogledalo
+A recept, apoteka, pilula, doza > lek
+A saksofon, improvizacija, Nju Orleans, Armstrong > džez
+A saće, šapa, medved, teglica > med
+A scena, zavesa, sufler, premijera > pozorište
+A sedlo, uzde, galop, griva > konj
+A sir, paradajz, testo, Napulj > pica
+A skalpel, maska, sala, rez > hirurg
+A so, talasi, Jadran, plima > more
+A stalagmit, slepi miš, Resavska, mrak > pećina
+A tabla, kreda, dnevnik, odmor > škola
+A trupa, šator, klovn, akrobata > cirkus
+A vatrogasac, šmrk, dim, pepeo > požar
+A vrh, planinar, Everest, lavina > planina
+A Đerdap, Gvozdena vrata, Golubac, Lepenski Vir > Dunav
+A žice, gudalo, Stradivari, futrola > violina
+K Ajaćo; Austerlic; Sveta Jelena; Žozefina; Vaterlo; Korzikanac; francuski car > Napoleon Bonaparta
+K Alonso Kihano; La Manča; Rosinant; Dulsineja; Sančo Pansa; vetrenjače; Servantesov vitez > Don Kihot
+K Banjica; Novak kao prezime; Monte Karlo; Melburn; zlato u Parizu; Nole; srpski teniser > Novak Đoković
+K Bosfor; Vizant; Carigrad; Aja Sofija; Zlatni rog; dva kontinenta; najveći turski grad > Istanbul
+K Disperzija; prelamanje; kapljice; sedam boja; Sunce i kiša; luk; na nebu posle pljuska > Duga
+K Eholokacija; Hiroptera; visi naglavce; noćna aktivnost; pećine; leteći sisar; Drakulin simbol > Slepi miš
+K Epicentar; tektonske ploče; Rihter; seizmograf; potres; rušenje zgrada; tlo se trese > Zemljotres
+K Galilej; sočiva; ogledala; Habl; opservatorija; zvezde; gledanje u daljinu > Teleskop
+K Gutenbergov izum nije; Bartolomeo Kristofori; čekići; pedale; crne i bele; dirke; klavijaturni instrument > Klavir
+K Hromatofore; tri srca; plava krv; mastilo; bez kostiju; glavonožac; osam krakova > Hobotnica
+K Japanska reč; podmorski potres; talasna dužina; Indijski okean 2004; povlačenje mora; obala; ogroman talas > Cunami
+K Kamelidi; trepavice u dva reda; dromedar; karavan; grba; pustinja; lađa pustinje > Kamila
+K Kineski izum; bambus i svila; Meri Popins; drška; žice; sklapa se; štiti od kiše > Kišobran
+K Kinesko otkriće; magnetizam; igla; ruža vetrova; moreplovci; strane sveta; pokazuje sever > Kompas
+K Klepsidra kao preteča; Hajgens; klatno; mehanizam; kazaljke; brojčanik; pokazuje vreme > Sat
+K Laguna; duždevi; Marko Polo; Rialto; karneval s maskama; gondole; grad na vodi > Venecija
+K Monotrem; elektroreceptori; otrovna mamuza; Australija; leže jaja; pačji kljun; sisar sa kljunom > Kljunar
+K Nišava; Medijana; Čegar; Ćele-kula; rodno mesto Konstantina; Nišville; najveći grad južne Srbije > Niš
+K Obrazne kesice nema; brana; jaz; veliki sekutići; pljosnat rep; glodar; graditelj na reci > Dabar
+K Pariz; 1937; bombardovanje; Baskija; crno-bela; bik i konj; Pikasova slika > Gernika
+K Petrograd; lihvarka; sekira; Sonja Marmeladova; Porfirije; Raskoljnikov; roman Dostojevskog > Zločin i kazna
+K Petrovaradin; Dunav; Matica srpska; Dunavski park; Exit; Srpska Atina; glavni grad Vojvodine > Novi Sad
+K Polonijum i radijum; dve Nobelove nagrade; Sorbona; Varšava; radioaktivnost; supruga Pjera; dva prezimena, Sklodovska > Marija Kiri
+K Ptica neletačica; Novi Zeland; noćna; dugačak kljun; nacionalni simbol; veliko jaje; ime kao voće > Kivi
+K Rodom iz Bona; Beč; Elizi; Mesečeva sonata; Oda radosti; gluvoća; Deveta simfonija > Ludvig van Betoven
+K Saroski ciklus; korona; umbra; Mesec; zaklanjanje; dnevni mrak; Sunce nestaje > Pomračenje Sunca
+K Severni Atlantik; 1912; Sautempton; Džek i Rouz; Džejms Kameron; ledeni breg; potonuli brod > Titanik
+K Smiljan; Gospić; Kolorado Springs; Njujork; Edison kao rival; naizmenična struja; jedinica za magnetnu indukciju > Nikola Tesla
+K Stratford; Glob teatar; soneti; En Hatavej; Magbet; Hamlet; Romeo i Julija > Vilijam Šekspir
+K Sunčev vetar; magnetosfera; jonizacija; Arktik; zelena svetlost; noćno nebo; severno sijanje > Polarna svetlost
+K Tehuantepek nije; Gvanabara; Korkovado; Marakana; Kopakabana; karneval; statua Hrista Spasitelja > Rio de Žaneiro
+K Tibar; sedam brežuljaka; Trevi; Koloseum; Romul i Rem; Vatikan u njemu; glavni grad Italije > Rim
+K Travnik; Mlada Bosna; Ex Ponto; Prokleta avlija; ambasador u Berlinu; Nobelova nagrada 1961; Na Drini ćuprija > Ivo Andrić
+K Tršić; Beč; hroma noga; Srpski rječnik; Kopitar; reforma azbuke; piši kao što govoriš > Vuk Karadžić
+K Ulm; patentni zavod; Bern; fotoelektrični efekat; Prinston; isplažen jezik; teorija relativnosti > Albert Ajnštajn
+K Ursidi; Sečuan; lažni palac; ugrožena vrsta; bambus; crno-bela; kineski medved > Velika panda
+K Vinči; anatomski crteži; ogledalsko pismo; leteće mašine; Tajna večera; renesansni genije; Mona Liza > Leonardo da Vinči
+K Višegrad; kapija; vezir; Radisav; Mehmed-paša Sokolović; most; Andrićev roman > Na Drini ćuprija
+K Vltava; Hradčani; defenestracija; Kafka; orloj; Karlov most; glavni grad Češke > Prag
+K Vojna akademija nije; Đenka; Bili Piton; Topalovići; pogrebnici; Laki; film Maratonci > Maratonci trče počasni krug
+S Spoji državu sa glavnim gradom > Australija = Kanbera; Kanada = Otava; Brazil = Brazilija; Turska = Ankara; Maroko = Rabat; Švajcarska = Bern; Novi Zeland = Velington; Peru = Lima
+S Spoji film sa rediteljem > Ko to tamo peva = Slobodan Šijan; Skupljači perja = Aleksandar Petrović; Valter brani Sarajevo = Hajrudin Krvavac; Podzemlje = Emir Kusturica; Nacionalna klasa = Goran Marković; Lepa sela lepo gore = Srđan Dragojević; Bitka na Neretvi = Veljko Bulajić; Maratonci trče počasni krug = Slobodan Šijan
+S Spoji grčkog boga sa oblašću kojom vlada > Zevs = nebo i grom; Posejdon = more; Had = podzemni svet; Ares = rat; Afrodita = ljubav i lepota; Demetra = zemljoradnja; Dionis = vino; Hipnos = san
+S Spoji hemijski element sa simbolom > zlato = Au; srebro = Ag; gvožđe = Fe; bakar = Cu; olovo = Pb; kalaj = Sn; natrijum = Na; kalijum = K
+S Spoji istorijski događaj sa godinom > Kosovska bitka = 1389; Pad Carigrada = 1453; Otkriće Amerike = 1492; Francuska revolucija = 1789; Prvi srpski ustanak = 1804; Drugi srpski ustanak = 1815; Berlinski kongres = 1878; Sarajevski atentat = 1914
+S Spoji pisca sa delom > Ivo Andrić = Na Drini ćuprija; Meša Selimović = Derviš i smrt; Miloš Crnjanski = Seobe; Borisav Stanković = Nečista krv; Dobrica Ćosić = Koreni; Branko Ćopić = Orlovi rano lete; Stevan Sremac = Pop Ćira i pop Spira; Danilo Kiš = Enciklopedija mrtvih
+S Spoji planinu sa njenim najvišim vrhom > Kopaonik = Pančićev vrh; Stara planina = Midžor; Tara = Kozji rid; Zlatibor = Tornik; Durmitor = Bobotov kuk; Šar planina = Titov vrh; Rtanj = Šiljak; Fruška gora = Crveni čot
+S Spoji pronalazača sa pronalaskom > Aleksandar Grejam Bel = telefon; Tomas Edison = fonograf; Alfred Nobel = dinamit; Johan Gutenberg = štamparska presa; Džejms Vat = usavršena parna mašina; Aleksandro Volta = električna baterija; Rudolf Dizel = dizel motor; Laslo Biro = hemijska olovka
+S Spoji reku sa gradom kroz koji protiče > Sena = Pariz; Temza = London; Tibar = Rim; Vltava = Prag; Nišava = Niš; Ibar = Kraljevo; Tajo = Lisabon; Visla = Varšava
+S Spoji sportistu sa sportom > Novak Đoković = tenis; Nikola Jokić = košarka; Ivana Španović = atletika; Milorad Čavić = plivanje; Tijana Bošković = odbojka; Jovana Preković = karate; Damir Mikec = streljaštvo; Dragan Džajić = fudbal
+S Spoji zanatliju sa onim što izrađuje ili obrađuje > kovač = metalni predmeti; stolar = nameštaj od drveta; krojač = odela; obućar = cipele; grnčar = posude od gline; pekar = hleb; zlatar = nakit; bačvar = burad
+S Spoji životinju sa nazivom mladunčeta > konj = ždrebe; krava = tele; ovca = jagnje; koza = jare; svinja = prase; pas = štene; medved = meče; magarac = pule
+Z Gde je Napoleon pretrpeo konačni poraz 1815. godine? > Kod Vaterloa | Kod Lajpciga | Kod Austerlica | Kod Borodina
+Z Kako se naziva strah od zatvorenog prostora? > Klaustrofobija | Agorafobija | Akrofobija | Arahnofobija
+Z Kako se zove detektiv koga je stvorila Agata Kristi, a poznat je po brkovima i „malim sivim ćelijama”? > Herkul Poaro | Šerlok Holms | Žil Megre | Filip Marlo
+Z Kako se zove zanatlija koji izrađuje i popravlja predmete od drveta, poput nameštaja? > Stolar | Bravar | Limar | Kolar
+Z Ko je autor komedije „Pokondirena tikva”? > Jovan Sterija Popović | Branislav Nušić | Joakim Vujić | Milovan Glišić
+Z Ko je autor romana „Derviš i smrt”? > Meša Selimović | Ivo Andrić | Branko Ćopić | Borislav Pekić
+Z Ko je autor romana „Nečista krv”? > Borisav Stanković | Stevan Sremac | Simo Matavulj | Janko Veselinović
+Z Ko je autor romana „Zločin i kazna”? > Fjodor Dostojevski | Lav Tolstoj | Ivan Turgenjev | Anton Čehov
+Z Ko je autor slike „Seoba Srba”? > Paja Jovanović | Uroš Predić | Đura Jakšić | Nadežda Petrović
+Z Ko je autor zbirke za decu „Ježeva kućica”? > Branko Ćopić | Dušan Radović | Jovan Jovanović Zmaj | Desanka Maksimović
+Z Ko je bio prvi kralj obnovljene Kraljevine Srbije 1882. godine? > Milan Obrenović | Aleksandar Obrenović | Petar I Karađorđević | Mihailo Obrenović
+Z Ko je bio prvi rimski car? > Avgust | Julije Cezar | Tiberije | Neron
+Z Ko je bio vođa Drugog srpskog ustanka? > Miloš Obrenović | Karađorđe Petrović | Hajduk Veljko | Stevan Sinđelić
+Z Ko je komponovao ciklus koncerata „Četiri godišnja doba”? > Antonio Vivaldi | Johan Sebastijan Bah | Volfgang Amadeus Mocart | Jozef Hajdn
+Z Ko je komponovao „Rukoveti”? > Stevan Stojanović Mokranjac | Josif Marinković | Kornelije Stanković | Petar Konjović
+Z Ko je napisao komediju „Gospođa ministarka”? > Branislav Nušić | Jovan Sterija Popović | Kosta Trifković | Dušan Kovačević
+Z Ko je napisao roman „Don Kihot”? > Migel de Servantes | Lope de Vega | Đovani Bokačo | Fransoa Rable
+Z Ko je napisao roman „Na Drini ćuprija”? > Ivo Andrić | Meša Selimović | Miloš Crnjanski | Dobrica Ćosić
+Z Ko je napisao „Gorski vijenac”? > Petar II Petrović Njegoš | Branko Radičević | Đura Jakšić | Laza Kostić
+Z Ko je napisao „Hamleta”? > Vilijam Šekspir | Kristofer Marlo | Molijer | Johan Volfgang Gete
+Z Ko je napisao „Seobe”? > Miloš Crnjanski | Borisav Stanković | Rastko Petrović | Veljko Petrović
+Z Ko je naslikao sliku „Gernika”? > Pablo Pikaso | Salvador Dali | Huan Miro | Fransisko Goja
+Z Ko je naslikao „Mona Lizu”? > Leonardo da Vinči | Mikelanđelo | Rafael | Ticijan
+Z Ko je otkrio penicilin? > Aleksandar Fleming | Luj Paster | Robert Koh | Edvard Džener
+Z Ko je predvodio prvu ekspediciju koja je oplovila svet, ali je poginuo pre njenog završetka? > Fernando Magelan | Vasko da Gama | Frensis Drejk | Džejms Kuk
+Z Ko je režirao film „Ko to tamo peva”? > Slobodan Šijan | Goran Marković | Emir Kusturica | Srđan Karanović
+Z Ko je režirao film „Psiho”? > Alfred Hičkok | Orson Vels | Bili Vajlder | Stenli Kjubrik
+Z Ko je režirao film „Titanik” iz 1997. godine? > Džejms Kameron | Stiven Spilberg | Ridli Skot | Martin Skorseze
+Z Koja endemska četinarska vrsta iz okoline Tare nosi ime po srpskom botaničaru? > Pančićeva omorika | Munika | Molika | Krivulj
+Z Koja je najbliža planeta Suncu? > Merkur | Venera | Mars | Zemlja
+Z Koja je najbrža kopnena životinja? > Gepard | Lav | Antilopa gnu | Hrt
+Z Koja je najdublja tačka svetskih okeana? > Marijanski rov | Portorikanski rov | Javanski rov | Filipinski rov
+Z Koja je najduža reka koja celim tokom protiče kroz Srbiju? > Velika Morava | Drina | Ibar | Tisa
+Z Koja je najveća država na svetu po površini? > Rusija | Kanada | Kina | Sjedinjene Američke Države
+Z Koja je najveća planeta Sunčevog sistema? > Jupiter | Saturn | Neptun | Uran
+Z Koja je najveća pustinja na svetu izvan polarnih oblasti? > Sahara | Gobi | Kalahari | Atakama
+Z Koja je najveća životinja na Zemlji? > Plavi kit | Afrički slon | Kit ulješura | Kitopsina
+Z Koja reka protiče kroz Pariz? > Sena | Loara | Rona | Temza
+Z Koja zemlja je bila domaćin i osvajač prvog Svetskog prvenstva u fudbalu 1930. godine? > Urugvaj | Brazil | Argentina | Italija
+Z Koje godine je Ivo Andrić dobio Nobelovu nagradu za književnost? > 1961. | 1954. | 1965. | 1972.
+Z Koje godine je Kolumbo prvi put stigao do Amerike? > 1492. | 1498. | 1453. | 1519.
+Z Koje godine je pao Berlinski zid? > 1989. | 1987. | 1990. | 1991.
+Z Koje godine je počela Francuska revolucija? > 1789. | 1776. | 1799. | 1815.
+Z Koje godine je počeo Prvi srpski ustanak? > 1804. | 1815. | 1813. | 1830.
+Z Koje godine se odigrala Kosovska bitka? > 1389. | 1371. | 1448. | 1459.
+Z Koje je najveće prirodno jezero na Balkanskom poluostrvu? > Skadarsko jezero | Ohridsko jezero | Prespansko jezero | Dojransko jezero
+Z Koji car je osnovao Carigrad na mestu starog Vizantiona? > Konstantin Veliki | Justinijan | Teodosije | Dioklecijan
+Z Koji fudbalski klub iz Srbije je 1991. godine osvojio Kup evropskih šampiona? > Crvena zvezda | Partizan | Vojvodina | OFK Beograd
+Z Koji gas biljke uzimaju iz vazduha tokom fotosinteze? > Ugljen-dioksid | Kiseonik | Azot | Vodonik
+Z Koji glumac je tumačio Vita Korleonea u prvom delu filma „Kum”? > Marlon Brando | Al Pačino | Robert de Niro | Džejms Kan
+Z Koji glumac je tumačio lik Đekne u seriji „Đekna još nije umrla, a ka' će ne znamo”? > Veljko Mandić | Petar Božović | Bata Paskaljević | Miodrag Karadžić
+Z Koji grad je poznat po Ćele-kuli? > Niš | Kruševac | Smederevo | Vranje
+Z Koji hemijski simbol ima zlato? > Au | Ag | Zl | Fe
+Z Koji instrument služi za merenje vazdušnog pritiska? > Barometar | Higrometar | Anemometar | Termometar
+Z Koji je glavni grad Australije? > Kanbera | Sidnej | Melburn | Pert
+Z Koji je glavni grad Kanade? > Otava | Toronto | Montreal | Vankuver
+Z Koji je hemijski simbol za natrijum? > Na | N | Nt | K
+Z Koji je jedini sisar sposoban za pravi let? > Slepi miš | Leteća veverica | Leteći lemur | Šećerna poletuša
+Z Koji je najtvrđi prirodni mineral? > Dijamant | Korund | Kvarc | Topaz
+Z Koji je najviši vrh Stare planine u Srbiji? > Midžor | Pančićev vrh | Besna kobila | Rtanj
+Z Koji je prvi dugometražni animirani film studija Volt Dizni? > Snežana i sedam patuljaka | Pinokio | Bambi | Fantazija
+Z Koji je reditelj filma „Maratonci trče počasni krug”? > Slobodan Šijan | Dušan Kovačević | Goran Paskaljević | Zdravko Šotra
+Z Koji kompozitor je nastavio da stvara i kada je potpuno izgubio sluh? > Ludvig van Betoven | Frederik Šopen | Franc Šubert | Johanes Brams
+Z Koji moreuz razdvaja Evropu i Afriku? > Gibraltarski | Bosforski | Mesinski | Ormuski
+Z Koji organ u ljudskom telu proizvodi insulin? > Gušterača | Jetra | Bubreg | Slezina
+Z Koji pesnik je napisao pesmu „Santa Maria della Salute”? > Laza Kostić | Jovan Dučić | Milan Rakić | Vladislav Petković Dis
+Z Koji srpski naučnik je napisao autobiografiju „Sa pašnjaka do naučenjaka”? > Mihajlo Pupin | Milutin Milanković | Jovan Cvijić | Mihailo Petrović Alas
+Z Koji srpski vladar je 1346. godine krunisan za cara? > Stefan Dušan | Stefan Dečanski | Uroš V | Milutin
+Z Koji vitamin nastaje u koži pod dejstvom sunčeve svetlosti? > Vitamin D | Vitamin C | Vitamin A | Vitamin K
+Z Koliko godina traje jedan vek? > 100 | 10 | 50 | 1000
+Z Koliko igrača jedne ekipe je na terenu u odbojci? > Šest | Pet | Sedam | Osam
+Z Koliko kilometara, zaokruženo na jednu decimalu, iznosi dužina maratona? > 42,2 | 40,5 | 41,8 | 45,0
+Z Koliko kostiju obično ima skelet odraslog čoveka? > 206 | 186 | 226 | 256
+Z Koliko traje jedna četvrtina košarkaške utakmice po pravilima FIBA? > 10 minuta | 12 minuta | 8 minuta | 15 minuta
+Z Kroz koji od ovih glavnih gradova ne protiče Dunav? > Prag | Beč | Bratislava | Budimpešta
+Z Na kojoj planini se nalazi Pančićev vrh? > Na Kopaoniku | Na Tari | Na Zlatiboru | Na Goliji
+Z Na kom grend slem turniru se igra na šljaci? > Na Rolan Garosu | Na Vimbldonu | Na US openu | Na Australijan openu
+Z Na kom kongresu je Srbija 1878. godine dobila međunarodno priznatu nezavisnost? > Berlinskom | Bečkom | Pariskom | Londonskom
+Z Na kom kontinentu se nalaze Andi? > U Južnoj Americi | U Severnoj Americi | U Aziji | U Africi
+Z Od kog voća se tradicionalno pravi šljivovica? > Od šljive | Od kajsije | Od dunje | Od kruške
+Z U kom gradu je Jugoslavija 1970. godine postala svetski prvak u košarci? > U Ljubljani | U Beogradu | U Manili | U Sarajevu
+Z U kom gradu se nalazi Petrovaradinska tvrđava? > U Novom Sadu | U Subotici | U Zemunu | U Pančevu
+Z U kom gradu su održane prve moderne Olimpijske igre 1896. godine? > U Atini | U Parizu | U Londonu | U Rimu
+Z U kom gradu u današnjoj Srbiji je rođen car Konstantin Veliki? > Niš | Sremska Mitrovica | Zaječar | Požarevac
+Z U kom manastiru je 1219. godine proglašen za sedište prve srpske arhiepiskopije? > Žiča | Studenica | Mileševa | Sopoćani
+Z U kom selu je rođen Nikola Tesla? > U Smiljanu | U Idvoru | U Tršiću | U Gospiću
+Z U kom sportu se takmičila Jasna Šekarić? > U streljaštvu | U atletici | U džudou | U kajaku
+Z Za koji film je Emir Kusturica dobio svoju prvu Zlatnu palmu u Kanu? > Otac na službenom putu | Dom za vešanje | Podzemlje | Sjećaš li se Doli Bel

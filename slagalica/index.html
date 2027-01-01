@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>Slagalica rešavač</title>
+<meta name="claude:search" content="A solver for the seven games of the Serbian quiz Slagalica: longest word, Moj broj, Skočko, Spojnice, Ko zna zna, Korak po korak and Asocijacije. Fill in the board and the answer appears as you type, worked out on the device. In Serbian or English. Also: Countdown solver, Mastermind solver, quiz helper.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <button class="ic" id="back" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <h1 id="title">Slagalica</h1>
+  <button class="ic" id="shot" hidden><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button>
+  <button class="ic" id="help" hidden><svg viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 18v.1"/><circle cx="12" cy="12" r="10"/></svg></button>
+  <button class="ic" id="gear"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button>
+</div></header>
+<main><div class="wrap" id="app"></div></main>
+<input type="file" id="file" accept="image/*" hidden>
+<dialog id="dlg"></dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s0" viewBox="0 0 40 40"><circle cx="20" cy="21" r="16" fill="#f58a1f"/><path d="M5 17a16 16 0 0 1 30 0z" fill="#1747c9"/><circle cx="14" cy="22" r="3.4" fill="#fff"/><circle cx="26" cy="22" r="3.4" fill="#fff"/><circle cx="14.6" cy="22.4" r="1.6"/><circle cx="25.4" cy="22.4" r="1.6"/><path d="M12 28q8 7 16 0" fill="none" stroke="#5a1d00" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="s1" viewBox="0 0 40 40"><g fill="#111"><circle cx="20" cy="12" r="8"/><circle cx="11" cy="23" r="8"/><circle cx="29" cy="23" r="8"/><path d="M18 20h4l4 17H14z"/></g></symbol>
+  <symbol id="s2" viewBox="0 0 40 40"><path d="M20 3C24 12 36 16 36 25a8 8 0 0 1-13 5l3 7H14l3-7A8 8 0 0 1 4 25C4 16 16 12 20 3z" fill="#111"/></symbol>
+  <symbol id="s3" viewBox="0 0 40 40"><path d="M20 36C8 26 3 20 3 13a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 7-5 13-17 23z" fill="#d81f2a"/></symbol>
+  <symbol id="s4" viewBox="0 0 40 40"><path d="M20 3 33 20 20 37 7 20z" fill="#d81f2a"/></symbol>
+  <symbol id="s5" viewBox="0 0 40 40"><path d="m20 3 5 12 13 1-10 8 3 13-11-7-11 7 3-13L2 16l13-1z" fill="#f2b600"/></symbol>
+</svg>
+<script src="solvers.js"></script>
+<script src="screen.js"></script>
+<script src="mozak.js"></script>
+<script src="igraj.js"></script>
+<script src="memory.js"></script>
+<script src="text.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

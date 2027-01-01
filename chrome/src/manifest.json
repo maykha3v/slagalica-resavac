@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Slagalica rešavač",
+  "version": "2.0",
+  "description": "Čita igru iz kviza Slagalica sa otvorene stranice i daje rešenje. Nezvanična pomoć, nije povezana sa RTS-om.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "sidePanel", "storage"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "index.html" },
+  "action": { "default_title": "Pročitaj igru (Alt+S)", "default_icon": { "48": "icon48.png", "128": "icon128.png" } },
+  "commands": { "_execute_action": { "suggested_key": { "default": "Alt+S" } } },
+  "icons": { "48": "icon48.png", "128": "icon128.png" }
+}

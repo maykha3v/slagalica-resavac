@@ -1,0 +1,10 @@
+# secrets and build output
+signing/
+signing.properties
+local.properties
+*.jks
+build/
+.gradle/
+node_modules/
+*.apk
+__pycache__/

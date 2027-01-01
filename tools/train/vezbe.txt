@@ -1,0 +1,233 @@
+# Ručno napisani primeri u stilu kviza (nisu prepisani iz emisije).
+# A = kolona asocijacije: četiri pojma > rešenje
+A sneg, skije, vrh, Kopaonik > planina
+A mleko, sir, farma, rogovi > krava
+A kruna, dvorac, presto, šah > kralj
+A talas, so, plaža, brod > more
+A gitara, bubanj, pevač, koncert > muzika
+A lav, kavez, slon, posetilac > zoološki vrt
+A brašno, kvasac, pekara, kora > hleb
+A krila, pilot, let, aerodrom > avion
+A zub, bušilica, plomba, ordinacija > zubar
+A volan, točak, motor, garaža > automobil
+A pčela, košnica, slatko, tegla > med
+A mreža, servis, reket, Đoković > tenis
+A koš, lopta, trojka, parket > košarka
+A gol, sudija, korner, stadion > fudbal
+A tabla, kreda, učenik, zvono > škola
+A reč, strana, pisac, biblioteka > knjiga
+A list, grana, koren, stablo > drvo
+A grom, oblak, kišobran, bara > kiša
+A zlato, prst, brak, Saturn > prsten
+A rijeka, luk, stub, obala > most
+A peta, đon, pertla, koža > cipela
+A kost, lavež, lanac, šapa > pas
+A brkovi, miš, predenje, kandža > mačka
+A doktor, sestra, krevet, operacija > bolnica
+A kazaljka, minut, zid, pesak > sat
+A glumac, scena, zavesa, predstava > pozorište
+A platno, režiser, Oskar, kokice > film
+A boja, platno, okvir, četkica > slika
+A kosa, makaze, brijanje, fen > frizer
+A plavo, zvezda, oblak, ptica > nebo
+A vatra, sirena, crevo, lestve > vatrogasac
+A jaje, pero, kljun, petao > kokoška
+A grožđe, bure, čaša, podrum > vino
+A hmelj, pena, krigla, slad > pivo
+A zrno, šolja, kofein, džezva > kafa
+A žuto, kora, majmun, tropi > banana
+A crveno, kečap, salata, povrće > paradajz
+A suza, kuvanje, ljuska, glavica > luk
+A Gvozdeni, tron, predsednik, ostavka > vlast
+A ključ, kvaka, brava, šarka > vrata
+A staklo, pogled, roletna, zavesa > prozor
+A Pariz, Ajfel, Sena, bageta > Francuska
+A Rim, pica, čizma, Venecija > Italija
+A piramida, Nil, faraon, Kairo > Egipat
+A samba, Rio, karneval, Pele > Brazil
+A Moskva, votka, Sibir, Puškin > Rusija
+A suši, samuraj, Tokio, kimono > Japan
+A Berlin, Dojče, Ren, Bavarska > Nemačka
+A Atina, Akropolj, Krit, drahma > Grčka
+A klokan, Sidnej, bumerang, Kanbera > Australija
+A kengur, torba, skok, kontinent > Australija
+A Tesla, sijalica, napon, struja > elektricitet
+A vuk, baka, košara, šuma > Crvenkapa
+A Kopernik, teleskop, zvezde, planeta > astronomija
+A epruveta, element, Mendeljejev, reakcija > hemija
+A Njutn, sila, masa, brzina > fizika
+A sabiranje, broj, jednačina, Pitagora > matematika
+A Mars, Zemlja, orbita, Jupiter > planeta
+A mesec, noć, zvezda, tama > noć
+A kupola, krst, sveštenik, ikona > crkva
+A jelka, poklon, Badnje veče, pečenica > Božić
+A farbanje, jaje, zec, post > Uskrs
+A bodlje, lišće, zimski san, klupko > jež
+A Kosovo, 1389, Lazar, Murat > Kosovska bitka
+A Gavrilo, Sarajevo, Ferdinand, 1914 > Prvi svetski rat
+A Andrić, Drina, Višegrad, Nobel > Na Drini ćuprija
+A violina, gudalo, ključ, žica > violina
+A dirke, pedala, crno-belo, Šopen > klavir
+A kralj, pion, mat, tabla > šah
+A špil, as, dama, poker > karte
+A ring, rukavice, nokaut, runda > boks
+A bazen, kraul, naočare, delfin > plivanje
+A sedlo, griva, potkovica, galop > konj
+A pismo, markica, poštar, koverta > pošta
+A novac, kredit, šalter, sef > banka
+A zakon, sudija, toga, optuženi > sud
+A rešetke, ćelija, robija, čuvar > zatvor
+A puška, uniforma, kasarna, general > vojska
+A značka, pendrek, lisice, patrola > policija
+A šina, stanica, vagon, kondukter > voz
+A sidro, jedro, kapetan, luka > brod
+A mlin, polje, hleb, klas > pšenica
+A trn, latica, Mali princ, ljubav > ruža
+A perje, pernica, san, glava > jastuk
+A spavanje, dušek, posteljina, soba > krevet
+A špageti, sos, Italija, testo > pica
+A led, korneta, vanila, leto > sladoled
+A kakao, Švajcarska, mleko, praline > čokolada
+A pumpa, krv, ljubav, infarkt > srce
+A naočare, suza, vid, trepavica > oko
+A uho, sluh, minđuša, bubnjić > uvo
+A pluća, duvan, pepeo, dim > cigareta
+A Nušić, Gospođa ministarka, humor, Beograd > Branislav Nušić
+A mermer, dleto, Mikelanđelo, David > skulptura
+A Pikaso, Gernika, kubizam, Španija > Pablo Pikaso
+A bik, koride, flamenko, Madrid > Španija
+A Kalemegdan, Sava, Dunav, Skadarlija > Beograd
+A Exit, Petrovaradin, Zmaj, Dunav > Novi Sad
+A ćele, rostilj, Nišava, Konstantin > Niš
+A kiselina, citrus, žuto, limunada > limun
+A Njutn, Adam, pita, Snežana > jabuka
+A otrov, rep, zmija, pustinja > škorpija
+A otrov, jezik, svlak, klupko > zmija
+A svila, buba, dud, leptir > svila
+A mreža, osam, muva, otrov > pauk
+A kljova, surla, Afrika, Hanibal > slon
+A griva, kralj, džungla, savana > lav
+A grba, pustinja, karavan, voda > kamila
+A lopata, rudar, ugalj, jama > rudnik
+A lava, krater, erupcija, Vezuv > vulkan
+A Rihter, podrhtavanje, epicentar, ruševina > zemljotres
+A čekić, ekser, daska, strugotina > stolar
+A nakovanj, čekić, potkovica, vatra > kovač
+A igla, konac, makaze, haljina > krojač
+A tastatura, miš, ekran, procesor > računar
+A poziv, mobilni, slušalica, Bel > telefon
+A antena, program, ekran, daljinski > televizor
+A talas, stanica, frekvencija, Marinela > radio
+A blic, objektiv, sočivo, slika > fotoaparat
+A klinac, pelena, cucla, kolevka > beba
+A svekrva, muž, kuma, venčanica > mlada
+A Zevs, Olimp, mit, Hera > grčka mitologija
+A Šekspir, otrov, Verona, balkon > Romeo i Julija
+A Danska, duh, lobanja, Šekspir > Hamlet
+A vetrenjača, Sančo, Servantes, vitez > Don Kihot
+A tulipan, klompe, Amsterdam, vetrenjača > Holandija
+A sunčanje, more, kofer, odmor > leto
+A grudva, sanke, mraz, januar > zima
+A lišće, kiša, škola, berba > jesen
+A laste, cveće, pupoljak, mart > proleće
+# K = korak po korak: koraci od najtežeg > pojam
+K rođen je u Smiljanu; studirao je u Gracu; radio je kod Edisona; naizmenična struja; pronalazač > Nikola Tesla
+K nalazi se u Nepalu; visina joj je preko osam hiljada metara; osvojili su je Hilari i Tensing; Himalaji; najviša planina na svetu > Mont Everest
+K rođen je u Dolcu kod Travnika; bio je diplomata u Berlinu; napisao je Prokletu avliju; dobitnik Nobelove nagrade; Na Drini ćuprija > Ivo Andrić
+K glavni grad na reci Temzi; Hajd park; metro; Big Ben; Engleska > London
+K zanimao se za anatomiju; rođen je u Vinčiju; živeo je u Italiji; Tajna večera; Mona Liza > Leonardo da Vinči
+K reka; izvire u Nemačkoj; protiče kroz Beč; uliva se u Crno more; prolazi kroz Beograd > Dunav
+K srpski naučnik; rođen u Idvoru; predavao na Univerzitetu Kolumbija; Sa pašnjaka do naučenjaka; kalemovi > Mihajlo Pupin
+K ostrvo; zatočenik; rođen na Korzici; car Francuske; Vaterlo > Napoleon Bonaparta
+K životinja; sisar; živi u vodi; najveća na svetu; kit > plavi kit
+K rođen je u Tršiću; sakupljao je narodne pesme; napisao je rečnik; reformator jezika; piši kao što govoriš > Vuk Karadžić
+K nemački kompozitor; rođen u Bonu; Mesečeva sonata; Deveta simfonija; bio je gluv > Ludvig van Betoven
+K austrijski kompozitor; rođen u Salcburgu; čudo od deteta; Čarobna frula; Figarova ženidba > Volfgang Amadeus Mocart
+K teniser; rođen je u Beogradu; osvajač Vimbldona; prvi teniser sveta; Nole > Novak Đoković
+K metal; hemijski simbol mu je Au; žute je boje; nakit; medalja za prvo mesto > zlato
+K gas; hemijski simbol mu je O; otkrio ga je Pristli; neophodan za disanje; vazduh > kiseonik
+K grad; nalazi se na dva kontinenta; nekada Vizantion; Carigrad; Aja Sofija > Istanbul
+K planeta; ima mnogo satelita; gasoviti džin; prstenovi; šesta od Sunca > Saturn
+K vođa Prvog srpskog ustanka; rođen u Viševcu; ubijen u Radovanjskom lugu; osnivač dinastije; vožd > Karađorđe
+K ruski pisac; grof; rođen u Jasnoj Poljani; Ana Karenjina; Rat i mir > Lav Tolstoj
+K nemački fizičar; radio u zavodu za patente; Nobelova nagrada za fotoelektrični efekat; rođen u Ulmu; teorija relativiteta > Albert Ajnštajn
+K poljska naučnica; radila u Parizu; dve Nobelove nagrade; otkrila polonijum; radijum > Marija Kiri
+K manastir u Srbiji; zadužbina kralja Uroša; nalazi se kod Prijepolja; Mileševa; freska > Beli anđeo
+K država; glavni grad joj je Lisabon; zemlja moreplovaca; Magelan; Kristijano Ronaldo > Portugal
+K organ; nalazi se u grudnom košu; ima četiri komore; pumpa krv; simbol ljubavi > srce
+K srpska slikarka; rođena u Čakovu; živela u Beogradu; učila u Beču i Minhenu; autoportret > Katarina Ivanović
+K engleska spisateljica; napisala je preko šezdeset romana; Mišolovka; Mis Marpl; Herkul Poaro > Agata Kristi
+K italijanski moreplovac; rođen u Đenovi; plovio za španske kraljeve; Santa Marija; otkrio Ameriku > Kristifor Kolumbo
+K britanski rok sastav; nastao u Liverpulu; Ringo Star; Pol Makartni; Džon Lenon > Bitlsi
+K reka u Africi; uliva se u Sredozemno more; Asuan; Kairo; najduža reka Afrike > Nil
+K kraljica Egipta; poslednja iz dinastije Ptolemeja; Cezar; Marko Antonije; zmija > Kleopatra
+# Z = ko zna zna: pitanje > tačan | ostali
+Z Koji je glavni grad Australije? > Kanbera | Sidnej | Melburn | Pert
+Z Ko je napisao roman Na Drini ćuprija? > Ivo Andrić | Miloš Crnjanski | Meša Selimović | Branko Ćopić
+Z Koji hemijski element ima simbol Fe? > gvožđe | fluor | fosfor | francijum
+Z Ko je naslikao Mona Lizu? > Leonardo da Vinči | Mikelanđelo | Rafael | Ticijan
+Z Koja planeta je najbliža Suncu? > Merkur | Venera | Mars | Zemlja
+Z Koje godine je počeo Prvi svetski rat? > 1914 | 1912 | 1918 | 1939
+Z Koja je najduža reka u Africi? > Nil | Kongo | Niger | Zambezi
+Z Ko je komponovao operu Aida? > Đuzepe Verdi | Đakomo Pučini | Đoakino Rosini | Rihard Vagner
+Z Koji je glavni grad Kanade? > Otava | Toronto | Montreal | Vankuver
+Z Ko je autor romana Seobe? > Miloš Crnjanski | Ivo Andrić | Dobrica Ćosić | Borisav Stanković
+Z U kom gradu se nalazi Koloseum? > Rim | Atina | Milano | Napulj
+Z Koja je valuta Japana? > jen | juan | von | rupija
+Z Ko je napisao dramu Hamlet? > Vilijam Šekspir | Molijer | Gete | Ibzen
+Z Kako se zove najveći okean? > Tihi okean | Atlantski okean | Indijski okean | Severni ledeni okean
+Z Koji organ proizvodi insulin? > pankreas | jetra | bubreg | slezina
+Z Ko je otkrio penicilin? > Aleksandar Fleming | Luj Paster | Robert Koh | Edvard Džener
+Z Koja reka protiče kroz Pariz? > Sena | Loara | Rona | Temza
+Z Na kojoj planini se nalazi Zlatibor? > Zlatibor | Tara | Kopaonik | Zlatar
+Z Ko je bio prvi čovek na Mesecu? > Nil Armstrong | Jurij Gagarin | Baz Oldrin | Džon Glen
+Z Ko je bio prvi čovek u svemiru? > Jurij Gagarin | Nil Armstrong | Valentina Tereškova | Alan Šepard
+Z U kojoj državi se nalazi Maču Pikču? > Peru | Bolivija | Čile | Meksiko
+Z Ko je napisao Gorski vijenac? > Petar II Petrović Njegoš | Laza Kostić | Vuk Karadžić | Ivan Mažuranić
+Z Koji je glavni grad Turske? > Ankara | Istanbul | Izmir | Bursa
+Z Koja životinja je najbrža na kopnu? > gepard | lav | antilopa | konj
+Z Ko je naslikao Gerniku? > Pablo Pikaso | Salvador Dali | Fransisko Goja | Huan Miro
+Z U kom gradu je sedište Ujedinjenih nacija? > Njujork | Ženeva | Vašington | Brisel
+Z Koji je najveći organ ljudskog tela? > koža | jetra | pluća | mozak
+Z Ko je osnivač psihoanalize? > Sigmund Frojd | Karl Gustav Jung | Alfred Adler | Ivan Pavlov
+Z Kojem narodu je pripadao Džingis Kan? > Mongoli | Huni | Tatari | Avari
+Z Koja je prestonica Mađarske? > Budimpešta | Bukurešt | Bratislava | Beč
+Z Ko je napisao Zločin i kaznu? > Fjodor Dostojevski | Lav Tolstoj | Anton Čehov | Nikolaj Gogolj
+Z Koji instrument je svirao Nikolo Paganini? > violina | klavir | flauta | violončelo
+Z U kom gradu se nalazi Ćele-kula? > Niš | Beograd | Kragujevac | Kruševac
+Z Koji car je doneo Dušanov zakonik? > car Dušan | car Uroš | kralj Milutin | knez Lazar
+Z Ko je režirao film Podzemlje? > Emir Kusturica | Dušan Kovačević | Goran Paskaljević | Želimir Žilnik
+Z Koja država ima najviše stanovnika u Africi? > Nigerija | Egipat | Etiopija | Južna Afrika
+Z Od čega se pravi tofu? > soja | pirinač | mleko | kukuruz
+Z Kako se zove nauka o pticama? > ornitologija | entomologija | ihtiologija | herpetologija
+Z Kako se zove nauka o insektima? > entomologija | ornitologija | etimologija | ekologija
+Z Koji gas biljke uzimaju u fotosintezi? > ugljen-dioksid | kiseonik | azot | vodonik
+Z U kojoj zemlji je rođen Mocart? > Austrija | Nemačka | Italija | Mađarska
+Z Koji grad je bio domaćin Olimpijskih igara 1984. zimi? > Sarajevo | Los Anđeles | Kalgari | Lilehamer
+Z Ko je izumeo telefon? > Aleksandar Grejam Bel | Tomas Edison | Nikola Tesla | Samjuel Morze
+Z Koji je glavni grad Maroka? > Rabat | Kazablanka | Marakeš | Fes
+Z Koliko igrača ima odbojkaški tim na terenu? > 6 | 5 | 7 | 11
+Z Ko je bog mora u grčkoj mitologiji? > Posejdon | Zevs | Had | Apolon
+Z Ko je bog rata u rimskoj mitologiji? > Mars | Jupiter | Neptun | Merkur
+Z Koja je najviša planina u Africi? > Kilimandžaro | Kenija | Atlas | Ruvenzori
+Z Ko je autor romana Derviš i smrt? > Meša Selimović | Ivo Andrić | Danilo Kiš | Skender Kulenović
+Z Ko je napisao roman Bašta, pepeo? > Danilo Kiš | Milorad Pavić | Borislav Pekić | Aleksandar Tišma
+Z Ko je napisao Hazarski rečnik? > Milorad Pavić | Danilo Kiš | Dragoslav Mihailović | Momo Kapor
+Z Koja država je osvojila prvo svetsko prvenstvo u fudbalu? > Urugvaj | Brazil | Argentina | Italija
+Z Kako se zove mladunče konja? > ždrebe | tele | jagnje | jare
+Z Koji vitamin nastaje pod dejstvom sunca? > vitamin D | vitamin C | vitamin A | vitamin K
+Z Kojoj porodici pripada krompir? > pomoćnice | ruže | leptirnjače | krstašice
+Z Koji je najveći kontinent? > Azija | Afrika | Severna Amerika | Evropa
+# S = spojnice: šta se spaja > levo = desno; ...
+S Države i glavni gradovi > Norveška = Oslo; Švedska = Stokholm; Danska = Kopenhagen; Finska = Helsinki; Portugal = Lisabon; Poljska = Varšava; Irska = Dablin; Češka = Prag
+S Pisci i dela > Ivo Andrić = Prokleta avlija; Meša Selimović = Tvrđava; Borisav Stanković = Nečista krv; Stevan Sremac = Zona Zamfirova; Branislav Nušić = Narodni poslanik; Danilo Kiš = Peščanik; Dobrica Ćosić = Koreni; Miloš Crnjanski = Roman o Londonu
+S Pronalazači i izumi > Edison = sijalica; Bel = telefon; Nobel = dinamit; Gutenberg = štamparska presa; Dizel = motor; Vat = parna mašina; Brajl = pismo za slepe; Morze = telegraf
+S Kompozitori i dela > Čajkovski = Labudovo jezero; Verdi = Aida; Bize = Karmen; Mocart = Čarobna frula; Vivaldi = Četiri godišnja doba; Ravel = Bolero; Rosini = Seviljski berberin; Betoven = Oda radosti
+S Životinje i mladunci > konj = ždrebe; krava = tele; ovca = jagnje; koza = jare; svinja = prase; pas = štene; kokoška = pile; mačka = mače
+S Reke i gradovi > Sena = Pariz; Temza = London; Tibar = Rim; Sprea = Berlin; Dunav = Beč; Visla = Varšava; Nišava = Niš; Nil = Kairo
+S Valute i države > jen = Japan; funta = Velika Britanija; zlot = Poljska; forinta = Mađarska; lev = Bugarska; rublja = Rusija; rupija = Indija; dolar = Sjedinjene Američke Države
+S Slikari i slike > Leonardo da Vinči = Mona Liza; Vinsent van Gog = Suncokreti; Edvard Munk = Krik; Pablo Pikaso = Gernika; Salvador Dali = Postojanost sećanja; Paja Jovanović = Seoba Srba; Jan Vermer = Devojka sa bisernom minđušom; Uroš Predić = Kosovka devojka
+S Hemijski elementi i simboli > zlato = Au; srebro = Ag; gvožđe = Fe; kalijum = K; natrijum = Na; olovo = Pb; živa = Hg; bakar = Cu
+S Zanimanja i alat > frizer = makaze; kovač = nakovanj; slikar = četkica; zidar = mistrija; ribar = udica; lekar = stetoskop; drvoseča = sekira; baštovan = grablje
+S Sportisti i sportovi > Novak Đoković = tenis; Milorad Čavić = plivanje; Vlade Divac = košarka; Dragan Stojković = fudbal; Muhamed Ali = boks; Jusein Bolt = atletika; Mihael Šumaher = formula 1; Davor Štefanek = rvanje
+S Manastiri i ktitori > Studenica = Stefan Nemanja; Gračanica = kralj Milutin; Visoki Dečani = Stefan Dečanski; Ravanica = knez Lazar; Manasija = despot Stefan Lazarević; Mileševa = kralj Vladislav; Sopoćani = kralj Uroš I; Ljubostinja = kneginja Milica

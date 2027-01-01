@@ -1,0 +1,135 @@
+ljubav: srce, poljubac, Romeo, zagrljaj, Valentinovo, Amor, strast, slepa, pismo, brak, ruža, mržnja, Kupidon, prva, par, Venera
+brak: prsten, svadba, kum, razvod, muž, žena, vernost, matičar, ljubav, sreća, zajednica, bračni, Figaro, ugovor
+porodica: otac, majka, dete, kuća, brat, sestra, stablo, deda, krv, prezime, Adams, okupljanje, zakon
+majka: dete, otac, krv, Tereza, rođenje, hrabrost, Jugovića, zemlja, maćeha, ploča, mleko, dojenje, Brehtova
+dete: igračka, roditelj, vrtić, plač, beba, sin, sladoled, čudo, kolica, mladost, prvenac, Rozmeri, hranilica
+deda: unuk, brada, baba, penzija, brkovi, mraz, štap, Hajdi, naočare, repa, lula, ujak
+Deda Mraz: poklon, irvas, sanke, brada, jelka, Laponija, Rudolf, dimnjak, crveno, paketić, vreća, pismo
+san: jastuk, noć, krevet, Frojd, budilnik, spavanje, java, mašta, hrkanje, mora, zimski, letnje noći, sanovnik, dubok, Uspavana lepotica
+krevet: jastuk, san, dušek, čaršav, spavanje, soba, jorgan, bračni, posteljina, bolnica, madrac, sprat, Prokrust
+jastuk: krevet, perje, glava, san, navlaka, spavanje, vazdušni, tuča, posteljina, zagrljaj
+sto: stolica, stolnjak, ručak, noga, večera, okrugli, tanjir, kuhinja, operacioni, vitezovi, bilijar, pisaći, cifra, stona lampa
+stolica: sto, sedenje, naslon, noga, električna, klupa, rasklapanje, pleteno, bar, muzička, invalidska, Ljuljaška, prazna
+ogledalo: odraz, Snežana, lik, sujeverje, staklo, retrovizor, Alisa, Narcis, kupatilo, brijanje, maćeha, srča, vampir, duša
+sijalica: Edison, svetlo, struja, grlo, volfram, luster, ideja, prekidač, lampa, vat, mrak, nit, neon
+sveća: crkva, plamen, vosak, torta, rođendan, svećnjak, slava, večera, fitilj, auto, romantika, pčela, lojanica, groblje
+kuhinja: šporet, kuvar, lonac, tiganj, frižider, varjača, sudopera, jelo, recept, italijanska, sudovi, kecelja, pećnica, narodna
+kuvar: kapa, lonac, jelo, kuhinja, varjača, recept, kecelja, kašika, restoran, Patin, Stevan, začin, šef
+restoran: konobar, jelovnik, račun, kuvar, napojnica, sto, rezervacija, večera, kafana, zvezdica, Mišlen, hrana, kelner
+kafana: pesma, kelner, rakija, karirani stolnjak, muzika, astal, čaša, Znak pitanja, pepeljara, piće, starogradska, Tri šešira, boem
+kafić: konobar, piće, kafa, sto, separe, muzika, cola, sok, bašta, šank, internet, društvo
+pijaca: tezga, povrće, vaga, cenkanje, voće, Kalenić, seljak, ceger, zelena, kajmak, buvlja, prodavac
+prodavnica: kasa, račun, prodavac, roba, izlog, kupac, popust, cena, korpa, polica, kusur, samoposluga, tezga
+vojska: general, uniforma, puška, kasarna, vojnik, rov, čizma, stroj, zakletva, komanda, tenk, čin, desetina, pasulj, bataljon, spasa
+vojnik: puška, uniforma, čizma, Švejk, kasarna, rov, olovni, regrut, neznani, opasač, dužnost, šlem, mravi, stražar
+general: vojska, čin, epoleta, štab, uniforma, komanda, sekretar, De Gol, oružje, generalka, Mišić, probi
+rat: mir, vojska, oružje, front, bomba, Tolstoj, pobeda, hladni, primirje, veterani, Troja, bitka, hrvanje, ruža, Ares, zvezda, kapitulacija
+mir: golub, rat, Nobel, tišina, Tolstoj, primirje, maslinova grančica, potpis, spokoj, božji, hipi, Versaj, lula, sporazum
+bitka: Kosovo, vojska, mač, Marica, Vaterlo, poraz, Kolubara, neretva, cer, Stalingrad, oružje, pobeda, neda, pesma
+Kosovska bitka: 1389, Lazar, Murat, Obilić, Vidovdan, Gazimestan, Kosovo, božur, Jugovići, večera, jun
+puška: metak, vojnik, lovac, nišan, kundak, okidač, cev, lovačka, snajper, Čehov, dvocevka, lov, kremenjača
+policija: pendrek, značka, patrola, lisice, kazna, stanica, uniforma, inspektor, lopov, rotacija, plavo, istraga, tajna
+lopov: krađa, policija, maska, kradljivac, kalauz, Alibaba, zatvor, vreća, plen, Arsen Lupen, prilika, noć, bicikla, džep
+pljačka: banka, lopov, maska, sef, plen, pištolj, policija, vek, Boni i Klajd, zlatara, alarm
+detektiv: lupa, trag, Šerlok Holms, Poaro, zločin, slučaj, istraga, alibi, krimić, ubistvo, privatni, Kolombo, mantil
+zatvor: rešetka, ćelija, robija, čuvar, kazna, bekstvo, lopov, Alkatraz, Zabela, zatvorenik, osuda, brava, stomak, Montekristo, crevo
+sud: sudija, zakon, toga, optuženi, advokat, presuda, pravda, svedok, porota, zakletva, Hag, čekić, strašni, Kafka, kazna, čaša
+sudija: sud, toga, čekić, pištaljka, karton, presuda, fudbal, penal, Dred, pravda, pomoćni, Nušić, rotirajući, istražni
+advokat: sud, odbrana, klijent, zakon, kancelarija, branilac, toga, đavolji, parnica, tužilac, Meri Mekbil
+pravda: vaga, sud, Temida, zakon, istina, mač, slepa, povez, robin hud, sudija, jednakost
+zakon: sud, skupština, pravda, član, Dušan, ustav, paragraf, kršenje, advokat, odredba, jačeg, Marfi, gravitacija, Om, suza
+parlament: poslanik, glasanje, izbori, skupština, govornica, opozicija, zakon, stranka, mandat, predsednik, kvorum, Brisel, zastupnik
+izbori: glas, kutija, stranka, kampanja, lista, listić, kandidat, poslanik, pobeda, biračko mesto, sprej, mandat, krug
+predsednik: izbori, mandat, država, Vašington, inauguracija, Bela kuća, republika, Linkoln, potpredsednik, sednica, Mandela, skupština, ostavka
+kralj: kruna, dvorac, presto, šah, kraljica, prestolonaslednik, lav, karta, dinastija, Petar, Artur, Lir, žezlo, Milutin, pokera, plemić, Edip, pop
+car: kruna, presto, Dušan, Trojan, Rusija, Neron, rez, kralj, Lazar, palata, novo ruho, Konstantin, Franja Josif, Ivan Grozni, kozje uši
+kraljica: kruna, šah, Elizabeta, pčela, kralj, karta, Engleska, presto, drag, Viktorija, mravi, Snežna, Margo, Marija Antoaneta, med
+princ: bela konj, kralj, Mali, žaba, Pepeljuga, prestolonaslednik, kruna, Hamlet, Monako, Makijaveli, prosjak, poljubac, Čarls
+dvorac: kralj, kula, vitez, princeza, bedem, balska dvorana, Versaj, Drakula, jarak, Dunđerski, duh, Kafka, pesak, kruna, zamak
+zamak: kula, vitez, kralj, bedem, jarak, duh, Škotska, princeza, pokretni most, pesak, Golubac, Drakula, Kafka
+vitez: oklop, mač, konj, štit, turnir, kralj Artur, zamak, okrugli sto, Don Kihot, mejdan, koplje, šlem, plemić, zmaj, templar
+mač: vitez, štit, oklop, korice, Damokle, samuraj, Ekskalibur, dvoboj, oštrica, gladijator, mušketar, borba, sablja, pero
+zmaj: vatra, vitez, rep, krila, konac, Kina, princeza, Jova, sveti Đorđe, bajka, Petrovaradin, Ognjeni Vuk, papir, aždaja, Bruseli
+bajka: princeza, vila, zmaj, Andersen, braća Grim, Snežana, bilo jednom, veštica, patuljak, dete, čarobni štapić, Desanka, Baš Čelik, Pepeljuga
+veštica: metla, kotao, šešir, čini, Hogvarts, mačka, bradavica, Ivica i Marica, lomača, Salem, bajka, napitak, Makbet, baba roga
+Snežana: patuljak, jabuka, ogledalo, maćeha, sedam, princ, bajka, lovac, kovčeg, Dizni, sneg, gram
+Pepeljuga: cipelica, bal, ponoć, bundeva, princ, maćeha, kočija, sestra, vila, staklo, bajka, pepeo, metla
+Crvenkapa: vuk, baka, korpa, šuma, lovac, bajka, kolač, Grim, kapa, čarolija
+Pinokio: nos, Đepeto, laž, drvo, lutak, vila, cvrčak, kit, Kolodi, magarac
+Petar Pan: Zvončica, Nedođija, kuka, Vendi, leteti, dečak, gusar, zelena, Beri, Kapetan Kuka
+lutka: dete, Barbi, konac, pozorište, igračka, krpa, pozornica, vudu, izlog, kosa, porcelan, kućica, Ibzen, ventrilokvist
+cirkus: klovn, lav, šator, akrobata, dreser, žongler, arena, trapez, slon, Moira Orfei, publika, predstava, hodač na žici
+klovn: cirkus, crveni nos, smeh, perika, šminka, šator, Beli, suza, cipela, bal, Grok, Betmen
+smeh: šala, vic, komedija, suza, klovn, lek, humor, golicanje, osmeh, pošalica, vesela, zarazan, hijena
+vic: šala, smeh, Mujo, Haso, poenta, plavuša, humor, pričanje, Crnogorci, politički, bajat
+mađioničar: štapić, zec, šešir, trik, karta, iluzija, Hudini, abrakadabra, Koperfild, plašt, testera, nestajanje
+ples: muzika, valcer, tango, korak, bal, partner, balet, podijum, ritam, samba, vampir, zvezda, koreografija, Zorba
+balet: špic, Labudovo jezero, baletanka, ples, patika, Čajkovski, Boljšoj, balerina, piruete, Njižinski, štikla, opera
+opera: Aida, arija, Verdi, tenor, Karmen, libreto, Skala, Pavaroti, sopran, orkestar, Sidnej, pevač, sapunica, balet, fantom, mračna
+orkestar: dirigent, violina, gudači, nota, simfonija, truba, koncert, filharmonija, palica, opera, kamerni, Guča, Titanik
+violina: gudalo, žica, Paganini, Stradivarijus, ključ, orkestar, krov, gudač, prva, Kremona, duša, Stefan Milenković, Tasmin, konjska dlaka
+klavir: dirka, pedala, Šopen, pijanista, koncert, crno-belo, polukoncertni, štimer, Steinway, oktava, Betoven, prst, koncertni, Pogorelić
+gitara: žica, akord, Hendriks, struna, trzalica, električna, Španija, koncert, rok, flamenko, pražić, Klepton, logorska vatra, bas
+truba: Guča, Dragačevo, Boban Marković, orkestar, Armstrong, duvač, auto, sabor, jazz, usnik, limena, koncert, vojska
+bubanj: palica, činela, ritam, bubnjar, Ringo Star, opna, orkestar, rok, limeni, džungla, Gras, mašina, uvo, koža
+harmonika: meh, dugme, kolo, narodna muzika, Mirko Kodić, dirka, Bora Dugić, usna, kafana, remen, Lale
+frula: pastir, rupica, Bora Dugić, ovce, Čarobna, Mocart, kolo, drvo, duvanje, Pan, Hamelin, pacovi, Prislonica
+pesma: stih, refren, strofa, pesnik, Evrovizija, muzika, melodija, rima, hit, slavuj, ptica, kafana, labudova, himna, leto
+pesnik: stih, rima, pesma, muza, lira, Dučić, poezija, zbirka, strofa, Desanka, Dis, Homer, inspiracija, Jesenjin, boem, pegaz
+pisac: knjiga, pero, roman, Nobel, olovka, rukopis, Andrić, priča, inspiracija, stranica, duh, autogram, mašina
+olovka: papir, gumica, rezač, grafit, pisanje, pernica, škola, crtež, hemijska, srce, drvena, pero, lenjir, mina
+papir: olovka, makaze, kamen, Kina, avion, drvo, origami, list, toalet, reciklaža, štampač, tigar, sveska, celuloza, pepeljara
+stih: pesma, rima, strofa, pesnik, deseterac, refren, aleksandrinac, poezija, heksametar, slog
+reč: slovo, rečnik, jezik, govor, rečenica, obećanje, slog, ukrštenica, poslednja, slagalica, početak, strana, zadata, psovka
+slovo: azbuka, reč, abeceda, Vuk, ćirilica, prvo, A, pismo, bukvar, štampa, samoglasnik, alfa, mrtvo, ljubve, tastatura
+azbuka: slovo, ćirilica, Vuk, trideset, Ćirilo, bukvar, glagoljica, redosled, abeceda, Morze, a, buki
+Vuk Karadžić: azbuka, Tršić, rečnik, reforma, štap, jezik, Loznica, pesme, Kopitar, štula, pismo, Mina, ćirilica
+Ivo Andrić: Višegrad, Nobel, ćuprija, Travnik, Drina, pisac, Prokleta avlija, aska, diplomata, Gospođica, Travnička hronika, Jelena, Dolac
+Branislav Nušić: Gospođa ministarka, komedija, Autobiografija, Sumnjivo lice, Hajduci, Pokojnik, Knez Mihailova, Dr, Narodni poslanik, Ožalošćena porodica, Ben Akiba
+Šekspir: Hamlet, Romeo, Otelo, Stratford, Magbet, drama, Glob, sonet, Kralj Lir, Avon, san letnje noći, biti ili ne biti, goropad
+Hamlet: Danska, biti ili ne biti, Ofelija, lobanja, Šekspir, duh, princ, Elsinor, Laert, Horacije, drama, otrov
+Romeo i Julija: Verona, balkon, Šekspir, otrov, Kapuleti, ljubav, Montegi, tragedija, Di Kaprio, bodež, sveštenik
+Don Kihot: vetrenjača, Sančo Pansa, Servantes, vitez, Rosinante, Dulsineja, La Manča, koplje, magarac, Španija, roman
+Nikola Tesla: Smiljan, struja, golub, naizmenična, kalem, Edison, pronalazač, muzej, aerodrom, sto dinara, Lika, Njujork, Nijagara, patent, Kolorado Springs, auto
+Mihajlo Pupin: Idvor, Kolumbija, Pulicer, pašnjak, naučenjak, kalem, telefon, Banat, pastir, most, telekomunikacije, fizičar, konzul
+Novak Đoković: tenis, reket, Vimbldon, Nole, bekhend, grend slem, Jelena, Monako, Federer, Nadal, Vajda, Melburn, rekord, Kopaonik
+Karađorđe: ustanak, Orašac, vožd, Topola, Radovanje, Miloš, hajduk, Oplenac, buna na dahije, Crni Đorđe, Viševac, zvezda, trgovac
+Miloš Obrenović: ustanak, knez, Takovo, Kragujevac, Ljubica, Hatišerif, Topčider, dinastija, Crnuća, Gornji Milanovac, konak, brat
+Sveti Sava: Hilandar, Rastko, škola, Nemanja, Studenica, arhiepiskop, hram, Vračar, krmčija, januar, prosvetitelj, Žiča, Ikonija, Nikeja
+Beograd: Kalemegdan, Sava, Dunav, Skadarlija, Slavija, Avala, Terazije, Srbija, Zemun, Knez Mihailova, Ušće, prestonica, Arena, Bajrakli, dorćol, golub
+Novi Sad: Petrovaradin, Exit, Dunav, Matica srpska, Štrand, Zmaj Jovina, Vojvodina, Ribarsko ostrvo, katedrala, Liman, lala, Balaševićev, sat
+Niš: Ćele-kula, Nišava, Konstantin, tvrđava, burek, Čair, Medijana, Čegar, Stevan Sremac, jug, filmski susreti, Mala Bosna, duvan
+Srbija: Beograd, šajkača, dinar, orao, Morava, šljiva, Nemanjić, rakija, bože pravde, malina, grb, Šumadija, četiri ocila, kajmak, sloga
+Kopaonik: skije, Pančićev vrh, zima, Raška, Suvo Rudište, žičara, nacionalni park, srebrno jezero, Brzeće, planina, sneg
+Zlatibor: Čigota, pršuta, Tornik, planina, Užice, Sirogojno, džemper, vazduh, Stopića pećina, kajmak, jezero, Gostilje, bor
+Dunav: reka, Đerdap, Beč, Beograd, Novi Sad, Crno more, delta, Smederevo, Budimpešta, Švarcvald, valcer, Štraus, plav, alas, Golubac
+Kolumbo: Amerika, jaje, Santa Marija, Đenova, moreplovac, 1492, Nina, Pinta, Indija, Izabela, detektiv, Peter Folk, mantil
+Napoleon: Korzika, Vaterlo, Jelena, Elba, Žozefina, konjak, šešir, car, Francuska, Austerlic, Borodino, kolač, Farma, Kod nas
+Ajnštajn: relativitet, E=mc2, Mileva, genije, fizičar, Nobel, kosa, jezik, Ulm, Princeton, violina, patent
+Njutn: jabuka, gravitacija, sila, fizika, Engleska, zakon, binom, mehanika, teleskop, inercija
+Mocart: Salcburg, čudo od deteta, Čarobna frula, Rekvijem, Don Žuan, Beč, Salijeri, kugle, Amadeus, Figaro, perika, Mala noćna muzika
+Betoven: Peta simfonija, gluvoća, Bon, Mesečeva sonata, Za Elizu, Oda radosti, Fidelio, klavir, Eroika, bernardinac
+Leonardo da Vinči: Mona Liza, Tajna večera, renesansa, Vitruvijev čovek, kod, Firenca, pronalazač, Luvr, nindža, Italija, helikopter
+Mona Liza: osmeh, Luvr, Leonardo, Đokonda, portret, Pariz, zagonetka, slika, ruke, krađa
+Pablo Pikaso: Gernika, kubizam, plavi period, Malaga, golub, Španija, Gospođice iz Avinjona, slikar, ruže
+Van Gog: uvo, Suncokreti, Holandija, Arl, Teo, Zvezdana noć, slikar, Gogen, ludilo, ljudi koji jedu krompir
+Čarli Čaplin: štap, nemi film, šešir, brkovi, skitnica, Moderna vremena, Veliki diktator, Svetla velegrada, polucilindar, komičar
+Merilin Monro: plavuša, haljina, Kenedi, mladež, Neki to vole vruće, ventilacija, Holivud, Artur Miler, Di Mađo, srećan rođendan
+Bitlsi: Liverpul, Lenon, Jesterdej, podmornica, Ebi roud, buba, Mekartni, pešački prelaz, Ringo, bend, Hej Džud, frizura
+Titanik: ledeni breg, brod, Di Kaprio, potonuće, Selin Dion, 1912, Kejmeron, orkestar, čamac, Sautempton, Atlantik
+Džejms Bond: 007, agent, Flemingova, martini, Konori, Aston Martin, dozvola za ubistvo, Dabl O, Dr No, Kreg, smoking, kazino
+Betmen: Gotam, Robin, slepi miš, plašt, Džoker, Alfred, pećina, Brus Vejn, maska, Žena mačka, Kitn, Pingvin
+Supermen: plašt, Klark Kent, kriptonit, S, let, Luis Lejn, heroj, telefonska govornica, Kripton, čelik
+Tarzan: džungla, Džejn, lijana, majmun, Čita, krik, Vajsmiler, Barouz, povez
+Šerlok Holms: Votson, lula, violina, Bejker strit, detektiv, Konan Dojl, lupa, Morijarti, London, Baskervil, elementarno, kačket
+Drakula: vampir, Transilvanija, krv, očnjak, beli luk, kovčeg, Brem Stoker, glogov kolac, zamak, Vlad Cepeš, slepi miš, grof, rumunija
+vampir: krv, beli luk, Drakula, kolac, zub, Sava Savanović, kovčeg, noć, Zarožje, Sumrak, ogledalo, vodenica, grob
+Hari Poter: Hogvarts, metla, sova, čarobnjak, Rouling, ožiljak, Voldemor, naočare, štapić, kamen mudrosti, Ron, kvidič, 9 i tri četvrtine
+Alisa: zemlja čuda, zec, Luis Kerol, ogledalo, šeširdžija, kraljica, karte, mačka, čajanka, Kenon
+Robin Hud: luk, strela, Šervud, šuma, siromašni, Notingem, Merijan, Mali Džon, bogati, šerif, zelena, kapa
+Robinzon Kruso: ostrvo, Petko, brodolom, Defo, papagaj, splav, samoća, pustinjak, Smederevac
+Odisej: Itaka, Penelopa, Homer, Troja, sirena, kiklop, lutanje, Telemah, Kirka, lukavost, Kalipso, konj
+Troja: konj, Helena, Ahil, Paris, Homer, Hektor, Šliman, rat, Ilijada, Prijam, Ahilej, Bred Pit
+Zevs: Olimp, munja, Hera, bog, Jupiter, Atina, Kron, grom, Leda, Evropa, Prometej, mitologija
+Olimp: bog, Zevs, Grčka, planina, Hera, nektar, ambrozija, mitologija, kamera, Mitikas
+mitologija: bog, Zevs, heroj, Olimp, Herkul, legenda, Odin, Grčka, Perun, predanje, minotaur, Tor

@@ -1,0 +1,65 @@
+# Završna provera: napisano posle podešavanja, nikad korišćeno za učenje ni za popravke.
+A kaciga, guma, gume, staza > trka
+A olovka, guma, papir, lenjir > crtanje
+A klupa, drvo, staza, klackalica > park
+A lavirint, sir, rep, zamka > miš
+A sef, maska, plen, policija > pljačka
+A kopito, magarac, sedlo, trka > konj
+A dim, vatra, cigla, krov > dimnjak
+A jaje, brašno, šećer, krem > torta
+A vešalica, fioka, odeća, soba > orman
+A mreža, čamac, udica, štap > ribolov
+A tačka, zarez, slovo, reč > rečenica
+A med, zimski san, medvedica, šuma > medved
+A limes, integral, izvod, funkcija > matematika
+A Kolumbo, kauboj, dolar, Njujork > Amerika
+A vino, slava, sveća, kolač > slava
+A petak, trinaest, mačka, ogledalo > baksuz
+A Visoki Dečani, Studenica, monah, ikona > manastir
+A noga, koleno, peta, prsti > stopalo
+A seme, lopata, baštovan, plevljenje > bašta
+A note, dirigent, violina, koncert > orkestar
+A izbori, glas, poslanik, stranka > parlament
+A oluja, jedro, pravac, brzina > vetar
+A pustinja, Sahara, dina, staklo > pesak
+A Arhimed, brod, led, more > santa leda
+A sneg, staza, štapovi, skakaonica > skijanje
+A oklop, mač, turnir, zamak > vitez
+A pelud, latica, vaza, buket > cvet
+K rođen je u Firenci; proteran je iz rodnog grada; Beatriče; pakao, čistilište i raj; Božanstvena komedija > Dante Aligijeri
+K nalazi se u Parizu; nekada kraljevska palata; staklena piramida; muzej; Mona Liza > Luvr
+K hemijski element; tečan je na sobnoj temperaturi; otrovan je; simbol mu je Hg; termometar > živa
+K srpski komediograf; rođen kao Alkibijad; Sumnjivo lice; Gospođa ministarka; Narodni poslanik > Branislav Nušić
+K jezero na granici Srbije i Rumunije; nastalo izgradnjom brane; Dunav; hidroelektrana > Đerdapsko jezero
+K planeta; nazvana je po boginji ljubavi; najtoplija je; druga od Sunca; Zornjača > Venera
+K rođen je u Genovi; violinista; govorilo se da je prodao dušu đavolu; kapričo > Nikolo Paganini
+K sisar; živi u Australiji; jede eukaliptus; spava veći deo dana; torbar > koala
+K ruski kompozitor; Ščelkunčik; Uspavana lepotica; Labudovo jezero > Petar Iljič Čajkovski
+K švedski hemičar; testament; dinamit; nagrada > Alfred Nobel
+Z Koji je glavni grad Argentine? > Buenos Ajres | Montevideo | Santijago | Lima
+Z Koja je najveća pustinja na svetu sa toplom klimom? > Sahara | Gobi | Kalahari | Atakama
+Z Ko je napisao Rat i mir? > Lav Tolstoj | Fjodor Dostojevski | Ivan Turgenjev | Anton Čehov
+Z Koji je najviši vrh Srbije van Kosova i Metohije? > Midžor | Pančićev vrh | Tornik | Babin zub
+Z Koji hemijski element ima simbol Na? > natrijum | neon | nikl | azot
+Z Ko je naslikao Poslednji sud u Sikstinskoj kapeli? > Mikelanđelo | Rafael | Karavađo | Botičeli
+Z Koja je valuta Poljske? > zlot | kruna | forinta | lev
+Z Ko je komponovao Labudovo jezero? > Petar Iljič Čajkovski | Johan Sebastijan Bah | Franc Šubert | Frederik Šopen
+Z U kojoj državi je Bolivud? > Indija | Kina | Sjedinjene Američke Države | Japan
+Z Koji je najduži kost u ljudskom telu? > butna kost | golenjača | nadlaktica | rebro
+Z Ko je bio prvi predsednik SAD? > Džordž Vašington | Abraham Linkoln | Tomas Džeferson | Džon Adams
+Z Kako se zove nauka o zemljotresima? > seizmologija | meteorologija | geodezija | speleologija
+Z Koji je najmanji kontinent? > Australija | Evropa | Antarktik | Južna Amerika
+Z Ko je napisao roman Nečista krv? > Borisav Stanković | Simo Matavulj | Stevan Sremac | Janko Veselinović
+Z U kom gradu se nalazi Akropolj? > Atina | Solun | Rim | Istanbul
+Z Koji sport je trenirao Majkl Džordan? > košarka | bejzbol | tenis | boks
+Z Koja planeta ima najviše prstenova? > Saturn | Jupiter | Uran | Neptun
+Z Ko je osnivač dinastije Nemanjića? > Stefan Nemanja | Stefan Prvovenčani | Sveti Sava | kralj Milutin
+Z Koja reka protiče kroz Kairo? > Nil | Eufrat | Tigar | Jordan
+Z Koje boje je smaragd? > zelena | crvena | plava | žuta
+Z Ko je vajar spomenika Pobednik na Kalemegdanu? > Ivan Meštrović | Toma Rosandić | Đorđe Jovanović | Oto Logo
+Z Koji je glavni grad Švajcarske? > Bern | Cirih | Ženeva | Lozana
+Z Koja životinja je simbol Svetskog fonda za prirodu? > panda | tigar | orao | slon
+Z Koji organ proizvodi žuč? > jetra | želudac | slezina | bubreg
+S Države i gradovi > Italija = Milano; Španija = Barselona; Turska = Istanbul; Brazil = Rio de Žaneiro; Egipat = Aleksandrija; Indija = Mumbaj; Kanada = Toronto; Australija = Sidnej
+S Likovi i pisci > Ana Karenjina = Lav Tolstoj; Raskoljnikov = Fjodor Dostojevski; Hamlet = Vilijam Šekspir; Don Kihot = Migel de Servantes; Oliver Tvist = Čarls Dikens; Šerlok Holms = Artur Konan Dojl; Herkul Poaro = Agata Kristi; Kvazimodo = Viktor Igo
+S Nauke i predmeti > botanika = biljke; zoologija = životinje; geologija = Zemlja; astronomija = zvezde; lingvistika = jezik; kardiologija = srce; dermatologija = koža; numizmatika = novac
