@@ -6,6 +6,7 @@ const Mozak = (() => {
   const split = s => norm(s).match(/[\p{L}]+|\d+/gu) || [];
   const clean = s => s.replace(/ \([^)]*\)$/, '');
   let B = null;
+  const RARE = typeof process !== 'undefined' && process.env?.RARE ? +process.env.RARE : .25;
 
   function load(buffer) {
     const text = (a, n) => new TextDecoder().decode(new Uint8Array(buffer, a, n)), n = new DataView(buffer).getUint32(8, true);
@@ -39,16 +40,21 @@ const Mozak = (() => {
     const kn = bytes('keyN'), ki = bytes('keyI'), one = () => { let v = 0, sh = 0, x; do { x = ki[kp++]; v |= (x & 127) << sh; sh += 7; } while (x & 128); return v; }; let kp = 0;
     titles.forEach((x, i) => { const num = Array.from({ length: kn[i] }, one), k = num.every(v => v) ? num.map(v => v - 1).join(' ') : split(clean(x)).map((w, n) => num[n] ? num[n] - 1 : w).join(' '), o = B.title.get(k); if (o === undefined || B.fame[i] + (clean(x) === x ? 40 : 0) > B.fame[o] + (clean(titles[o]) === titles[o] ? 40 : 0)) B.title.set(k, i); });
     for (let i = 0; i < B.words; i++) B.named[i] = B.title.get(String(i)) ?? -1;
+    seen.clear(); for (const l of str('reci').split('\n')) { const [w, i] = l.split('\t'); seen.set(w, i === '-' ? -1 : parseInt(i, 36)); }
     // The knowledge base: everyday answers with their usual clues
-    B.known = new Map();
+    B.known = new Map(); const listed = new Map();
     for (const l of str('znanje').split('\n')) {
       const [a, c] = l.split(': '), k = key(a), one = /^\d+$/.test(k) && +k < B.words ? +k : -1, t = B.title.get(k), j = one >= 0 ? one : t === undefined ? -1 : B.words + t;
       if (j < 0) continue;
       if (one >= 0) B.noun[one] = 1;
       for (const clue of c.split(',').map(x => x.trim()).filter(Boolean)) for (const q of new Set([key(clue), ...content(clue).map(String)])) { const s = q === key(clue) ? 1 : .5, m = B.known.get(q) || B.known.set(q, new Map()).get(q); m.set(j, Math.max(m.get(j) || 0, s)); }
       const own = B.known.get('=' + k) || B.known.set('=' + k, new Map()).get('=' + k);
-      for (const clue of c.split(',')) { const q = key(clue), i = /^\d+$/.test(q) ? +q : -1; if (i >= 0 && i < B.words) own.set(i, .5); }
+      const all = listed.get(j) || listed.set(j, new Set()).get(j);
+      for (const clue of c.split(',')) { const q = key(clue), i = /^\d+$/.test(q) ? +q : -1; if (i >= 0 && i < B.words) { own.set(i, .5); all.add(i); } }
     }
+    B.listed = [...listed].map(([j, s]) => [j, Uint32Array.from(s)]);
+    // a clue that fits hundreds of answers says little about any of them
+    for (const [q, m] of B.known) if (q[0] !== '=' && m.size > 1) { const f = 1 / (1 + RARE * Math.log(m.size)); for (const [j, s] of m) m.set(j, s * f); }
     // Plain facts for the quiz, "what: answer" or "what:: thing=answer; thing=answer"
     B.facts = [];
     for (const l of str('fakti').split('\n')) {
@@ -56,7 +62,7 @@ const Mozak = (() => {
       if (many > 0) { const head = l.slice(0, many); for (const x of l.slice(many + 3).split('; ')) { const i = x.indexOf('='); if (i > 0) B.facts.push(fact(head, x.slice(0, i), x.slice(i + 1))); } } else B.facts.push(fact('', l.slice(0, cut), l.slice(cut + 2)));
     }
     B.factAt = new Map(); // answer or thing -> its facts
-    for (const f of B.facts) for (const k of new Set([f.key, f.thing, surname(f.raw)])) { if (k) (B.factAt.get(k) || B.factAt.set(k, []).get(k)).push(f); }
+    for (const f of B.facts) for (const k of new Set([f.key, f.thing, surname(f.raw), ...names(f.raw)])) { if (k) (B.factAt.get(k) || B.factAt.set(k, []).get(k)).push(f); }
     B.nouns = Uint32Array.from({ length: B.words }, (_, i) => i).filter(i => B.noun[i]);
     return true;
   }
@@ -65,11 +71,13 @@ const Mozak = (() => {
   const fact = (head, thing, answer) => ({ head: content(head), on: content(thing), key: plain(answer), thing: head ? plain(thing) : '', says: content(answer), raw: answer });
   // First names get spelled in many ways (Ferdinand, Fernando), so people are also found by surname
   const surname = s => /^\p{Lu}\p{Ll}+( \p{Lu}\p{Ll}+)+$/u.test(s.trim()) ? '~' + key(s.trim().split(' ').pop()) + s.trim()[0].toLowerCase() : '';
+  // and by either name alone: "Aleksandar" for Aleksandar Obrenović
+  const names = s => /^\p{Lu}\p{Ll}+( \p{Lu}\p{Ll}+)+$/u.test(s.trim()) ? s.trim().split(' ').map(w => '^' + key(w)) : [];
   // How surely the facts give this option as the answer, 0 to 1. Works both ways: "glavni grad Kanade" and "Otava je glavni grad ... države".
   function knows(terms, option, text = '') {
-    let best = 0; const k = plain(option), s = surname(Solvers.toLatin(option)), list = [...(B.factAt.get(k) || []), ...(s && B.factAt.get(s) || []).filter(f => f.key !== k)], q = new Set(terms), sum = a => a.reduce((s, i) => s + weight(i), 0), mine = content(option), all = sum(terms.filter(i => !mine.includes(i))) || 1;
+    let best = 0; const k = plain(option), s = surname(Solvers.toLatin(option)), part1 = /^\p{Lu}\p{Ll}+$/u.test(Solvers.toLatin(option).trim()) ? '^' + k : '', list = [...(part1 && B.factAt.get(part1) || []).filter(f => f.key !== k), ...(B.factAt.get(k) || []), ...(s && B.factAt.get(s) || []).filter(f => f.key !== k)], q = new Set(terms), sum = a => a.reduce((s, i) => s + weight(i), 0), mine = content(option), all = sum(terms.filter(i => !mine.includes(i))) || 1;
     for (const f of list) {
-      const named = f.key === k || (s && surname(f.raw) === s);
+      const named = f.key === k || (part1 && names(f.raw).includes(part1)) || (s && surname(f.raw) === s);
       const spelled = !named && !f.says.length && f.head.some(i => q.has(i)) && ` ${text.replace(/[?.,!"„“”]/g, ' ')} `.includes(` ${f.raw} `); if (spelled) { best = Math.max(best, .9); continue; } // a chemical symbol such as Na
       const on = named ? f.on : f.says; if (!on.length && !f.head.length) continue;
       const got = on.filter(i => q.has(i)), part = sum(on) ? sum(got) / sum(on) : 0; if (part < .5) continue;
@@ -111,15 +119,17 @@ const Mozak = (() => {
   }
   // ---------- Which subject do these clues point to? ----------
   // Every clue gives each candidate some points; "soft" below 1 rewards candidates that fit many clues over one strong match.
-  const points = (w, a, r, p, v, z = 0, b = 0) => w.a * a + w.r * r + w.p * p + w.v * v + w.z * z + w.b * b;
+  const points = (w, a, r, p, v, z = 0, b = 0, c = 0) => w.a * a + w.r * r + w.p * p + w.v * v + w.z * z + w.b * b + w.c * c;
   // prior: known subjects and everyday words are likelier answers
   const prior = (w, known, usual, isWord) => w.fame * known + (isWord ? w.usual * usual : -w.phrase);
+  // "slepo", "debelo", "mrtvo": taken for adverbs, but as a clue they describe a noun (slepo crevo). Their feminine form gives the adjective.
+  const clueWords = clue => { const c = content(clue), w = split(clue); if (w.length !== 1 || !/[oe]$/.test(w[0])) return c; const i = lemma(w[0].slice(0, -1) + 'a'); return i >= 0 && B.idf[i] > 0 && !c.includes(i) && (!c.length || !B.noun[c[0]]) ? [...c, i] : c; };
   function guess(clues, { n = 5, w, not = [], trace } = {}) {
     const T = B.titles.length, N = B.words, D = B.dim, V = B.vec, total = new Float32Array(N + T), hits = new Uint8Array(N + T), steps = [];
     const taken = new Set([...clues, ...not].map(key)), inClue = new Set(clues.flatMap(content));
     for (const clue of clues) {
-      const terms = content(clue); if (!terms.length) continue;
-      const fa = new Float32Array(N + T), fr = new Float32Array(N), fp = new Float32Array(N), fv = new Float32Array(N), mean = new Float32Array(D), fz = new Float32Array(N + T), fb = new Float32Array(N), sum = terms.reduce((s, i) => s + weight(i), 0) || 1; let near = false;
+      const terms = clueWords(clue); if (!terms.length && !B.known.has(key(clue))) continue;
+      const fa = new Float32Array(N + T), fr = new Float32Array(N), fp = new Float32Array(N), fv = new Float32Array(N), mean = new Float32Array(D), fz = new Float32Array(N + T), fb = new Float32Array(N), fc = new Float32Array(N + T), sum = terms.reduce((s, i) => s + weight(i), 0) || 1; let near = false;
       for (const i of terms) {
         const share = weight(i) / sum * Math.sqrt(terms.length);
         row(B.art, i, B.hiA, (t, x) => { fa[N + t] += share * x; });
@@ -130,17 +140,21 @@ const Mozak = (() => {
       }
       if (near) { // words with a similar meaning
         let len = 0; for (const x of mean) len += x * x; len = Math.sqrt(len) * 300 || 1;
-        for (const j of B.nouns) { let s = 0; for (let k = 0, q = j * D; k < D; k++) s += mean[k] * V[q + k]; s /= len; if (s > .15) fv[j] = s - .15; }
+        const like = new Float32Array(N);
+        for (let j = 0, q = 0; j < N; j++) { let s = 0; for (let k = 0; k < D; k++) s += mean[k] * V[q++]; like[j] = s / len; }
+        for (const j of B.nouns) if (like[j] > .15) fv[j] = like[j] - .15;
+        // an answer whose usual clues include something close to this one
+        for (const [j, list] of B.listed) { let one = 0, two = 0; for (const i of list) { const s = like[i]; if (s > one) { two = one; one = s; } else if (s > two) two = s; } const s = (one + two) / 2 - .35; if (s > 0) fc[j] = s; }
       }
       const end = terms[terms.length - 1]; if (end < N) row(B.next, end, B.hiF, (j, x) => { fb[j] = x; }); // the clue and the answer make a phrase
       const own = B.title.get(key(clue)); // the clue is itself a subject: what is its article about?
       if (own !== undefined) row(B.about, own, B.hiA, (j, x) => { if (j < N) fr[j] = x; });
       const q = key(clue), learned = (k, f) => { for (const [j, s] of B.known.get(k) || []) fz[j] = Math.max(fz[j], s * f); };
-      learned(q, 1); learned('=' + q, 1); if (terms.length > 1) for (const i of terms) learned(String(i), 1 / terms.length);
+      learned(q, 1); learned('=' + q, 1); if (terms.length === 1 && String(terms[0]) !== q) learned(String(terms[0]), 1); if (terms.length > 1) for (const i of terms) learned(String(i), 1 / terms.length);
       for (let j = 0; j < N; j++) { const t = B.named[j]; if (t >= 0) { fa[j] = fa[N + t]; fa[N + t] = 0; } }
-      for (const j of B.nouns) { const x = points(w, fa[j], fr[j], fp[j], fv[j], fz[j], fb[j]); if (x > 0) { total[j] += x ** w.soft; hits[j]++; } }
-      for (let j = N; j < N + T; j++) if (fa[j] || fz[j]) { total[j] += (w.a * fa[j] + w.z * fz[j]) ** w.soft; hits[j]++; }
-      if (trace) steps.push([fa, fr, fp, fv, fz, fb]);
+      for (const j of B.nouns) { const x = points(w, fa[j], fr[j], fp[j], fv[j], fz[j], fb[j], fc[j]); if (x > 0) { total[j] += x ** w.soft; hits[j]++; } }
+      for (let j = N; j < N + T; j++) if (fa[j] || fz[j] || fc[j]) { total[j] += (w.a * fa[j] + w.z * fz[j] + w.c * fc[j]) ** w.soft; hits[j]++; }
+      if (trace) steps.push([fa, fr, fp, fv, fz, fb, fc]);
     }
     const title = j => j < N ? B.named[j] : j - N, best = [], size = trace ? 1500 : 60, base = (j, s) => s * (1 + w.many * (hits[j] - 1) / clues.length) + prior(w, title(j) >= 0 ? B.fame[title(j)] / 32 : 0, B.freq[j] / 10, j < N);
     let low = -Infinity;

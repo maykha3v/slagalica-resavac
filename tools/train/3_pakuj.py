@@ -53,10 +53,23 @@ def lemma(w):
 keys = [[lemma(w) + 1 for w in re.findall(r'[^\W\d_]+|\d+', re.sub(r' \([^)]*\)$', '', t).lower())] for t in titles]
 parts['keyN'] = np.array([min(len(x), 255) for x in keys], np.uint8).tobytes(); parts['keyI'] = varint(np.array([i for x in keys for i in x[:255]]))
 import glob, os
-parts['znanje'] = '\n'.join(l.strip() for p in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'znanje*.txt'))) for l in open(p, encoding='utf8') if ': ' in l).encode()
+here = os.path.dirname(__file__); read = lambda pat: [l.strip() for p in sorted(glob.glob(os.path.join(here, pat))) for l in open(p, encoding='utf8') if ': ' in l and l[0] != '#']
+known, facts = read('znanje*.txt'), read('cinjenice*.txt')
+# answers that have no article and aren't a single word get a place of their own
+as_key = lambda t: ' '.join(str(lemma(w)) if lemma(w) >= 0 else w for w in re.findall(r'[^\W\d_]+|\d+', t.lower())); had = {as_key(re.sub(r' \([^)]*\)$', '', t)) for t in titles}; more = []
+for l in known:
+    a = l.split(': ')[0]; k2 = as_key(a)
+    if k2 and k2 not in had and not (k2.isdigit() and int(k2) < CLUE): had.add(k2); more.append(a)
+titles += more; keys += [[lemma(w) + 1 for w in re.findall(r'[^\W\d_]+|\d+', t.lower())] for t in more]
+parts['titles'] = '\n'.join(titles).encode(); parts['fame'] += bytes(len(more)); parts['leadN'] += bytes(len(more)); print('answers without an article', len(more))
+parts['keyN'] = np.array([min(len(x), 255) for x in keys], np.uint8).tobytes(); parts['keyI'] = varint(np.array([i for x in keys for i in x[:255]]))
+by_word = sp.csr_matrix((A.data, (new[A.col], A.row)), (len(order), len(titles)))
+# every word of the knowledge base and the facts with its base form, so loading stays quick
+parts['reci'] = '\n'.join(f"{w}\t{np.base_repr(lemma(w), 36).lower() if lemma(w) >= 0 else '-'}" for w in sorted({w for l in known + facts for w in re.findall(r'[^\W\d_]+|\d+', l.lower())})).encode()
+parts['znanje'] = '\n'.join(known).encode()
 follow = top(sp.load_npz(d + 'next.npz').tocsr()[:CLUE, :CLUE], 45); hiF = float(np.percentile(follow.data, 99.9))   # fixed phrases, from 2b_fraze.py
 parts['nextN'], parts['nextI'], parts['nextW'] = pack(follow, hiF)
-parts['fakti'] = '\n'.join(l.strip() for l in open(os.path.join(os.path.dirname(__file__), 'cinjenice.txt'), encoding='utf8') if ': ' in l and l[0] != '#').encode()
+parts['fakti'] = '\n'.join(facts).encode()
 parts['artN'], parts['artI'], parts['artW'] = pack(by_word, hiA); parts['nearN'], parts['nearI'], parts['nearW'] = pack(near, hiN)
 head = json.dumps({'v': 1, 'words': CLUE, 'dim': vec.shape[1], 'hiA': hiA, 'hiN': hiN, 'hiF': hiF, 'wide': {n: len(parts[n]) // c for n, c in (('artN', len(order)), ('nearN', CLUE), ('nextN', CLUE))}, 'parts': [[n, len(b)] for n, b in parts.items()]}).encode()
 with open(out, 'wb') as o:

@@ -27,18 +27,18 @@ Slagalica, Moj broj i Skočko se računaju tačno. Ostale četiri igre AI pogađ
 
 | Igra | Tačno iz prve | Među prvih 5 |
 |---|---|---|
-| Spojnice (parovi) | 94 od 96 | |
-| Ko zna zna (4 ponuđena) | 68 od 88 | |
-| Korak po korak (svi koraci otvoreni) | 22 od 40 | 31 od 40 |
-| Asocijacije (kolona, sva 4 polja) | 35 od 90 | 52 od 90 |
+| Spojnice (parovi) | 110 od 112 | |
+| Ko zna zna (4 ponuđena) | 89 od 100 | |
+| Korak po korak (svi koraci otvoreni) | 36 od 50 | 44 od 50 |
+| Asocijacije (kolona, sva 4 polja) | 97 od 122 | 111 od 122 |
 
-Pitanja je napisao drugi AI model i nisu iz emisije. Kolone, koraci i Ko zna zna su iz `tools/train/ispit2.txt` i nisu korišćeni za trening ni podešavanje. Brojevi su iz prvog prolaza, pre ispravki grešaka koje je taj ispit otkrio. Spojnice su iz ranijeg ispita (`ispit.txt`).
+Pitanja (`tools/train/ispit3.txt`) je napisao drugi AI model i nisu iz emisije. Nisu korišćena za trening ni podešavanje, a brojevi su iz prvog prolaza. Na težim kolonama iz `ispit2.txt` tačnih iz prve je oko polovine.
 
 Skočko se ne čita sa ekrana, odgovore igre prepisuješ dodirom.
 
 ## Kako uči
 
-AI je treniran na celoj srpskoj Vikipediji: koje reči idu zajedno, koje reči opisuju koji pojam i šta piše u uvodu svakog članka. Uz to je učio iz 250 miliona reči običnog teksta sa interneta, iz oko 780 ručno napisanih asocijacija i oko 2000 činjenica.
+AI je treniran na celoj srpskoj Vikipediji: koje reči idu zajedno, koje reči opisuju koji pojam i šta piše u uvodu svakog članka. Uz to je učio iz 250 miliona reči običnog teksta sa interneta, iz baze od oko 6900 pojmova sa asocijacijama i izrazima i oko 5700 činjenica (veći deo je napisao drugi AI model).
 
 Posle toga uči i iz tvojih igara. Kad igra pokaže šta je tačno (zeleno), šta je netačno (crveno) ili otkrije rešenje, to sam primeti i zapamti. Ista pitanja sledeći put zna odmah, a odbijen odgovor više ne nudi. Možeš i sam da dodirneš **Tačno**, **Netačno** ili **Upiši tačno**. U igri Spojnice se ishod ne prepoznaje sam, pa tu dodirni **Tačno**.
 

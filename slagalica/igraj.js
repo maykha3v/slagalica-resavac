@@ -3,8 +3,8 @@ const Igraj = (() => {
   const M = typeof Mozak !== 'undefined' ? Mozak : require('./mozak.js');
   // Tuned by tools/train/4_tezine.js
   const weights = {
-    kolona: { z: 8.412, b: .943, a: .688, r: .331, p: 1.085, v: 1.35, soft: .502, fame: .46, usual: .151, phrase: .023, many: .322, lead: .105 },
-    korak: { z: 11.275, b: .121, a: .354, r: .097, p: .706, v: .068, soft: .731, fame: .034, usual: .019, phrase: .255, many: .413, lead: 2.313 },
+    kolona: { z: 16, b: .7, c: 4, a: .461, r: .194, p: .742, v: 1.296, soft: .481, fame: .384, usual: .064, phrase: .015, many: .232, lead: .1 },
+    korak: { z: 11.528, b: .037, c: .114, a: .703, r: .139, p: .767, v: .033, soft: .745, fame: .027, usual: .004, phrase: .153, many: .178, lead: 2.317 },
     kozna: { fact: 2, ab: .041, ba: .001, p: .044, v: .001, art: .382, own: .554, other: .001, tight: .852, sharp: 3.5 },
     spojnice: { z: 6, b: .3, ab: 1, ba: .5, p: .8, v: 2, sharp: 1 },
   };
@@ -40,6 +40,7 @@ const Igraj = (() => {
   }
   const isNot = q => /(?<!\p{L})(nije|nisu|ne (?!zna|zove)\p{L}+|nema)(?!\p{L})/iu.test(Solvers.toLatin(q));
   function parts(q, options) {
+    q = Solvers.toLatin(q).replace(/(^|\s)mora(?=\s*[?.!]*$)/i, '$1more'); // the sea, not "must"
     const e = evidence(q, options), L = told(q, options);
     const terms = M.content(q); return options.map((o, i) => ({ ...M.fit(o, q), z: 0, b: 0, fact: M.knows(terms, o, q), art: Math.log1p(e[i]), own: L[i].own ** 2, other: L[i].other ** 2, tight: L[i].tight }));
   }
